@@ -1,0 +1,366 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Configuration;
+using System.Data;
+using System.Data.SqlClient;
+using System.IO;
+using System.Linq;
+using System.Web;
+using System.Web.Script.Serialization;
+using System.Web.Script.Services;
+using System.Web.Services;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+public partial class master_Default : System.Web.UI.Page
+{
+    csLogic cLogica = new csLogic();
+    protected ListItem lst = new ListItem("Seleccionar", "-1");
+    csUsuario cUsuario = new csUsuario();
+
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        cUsuario = (csUsuario)Session["Usuario"];
+        //this.Page.Form.Enctype = "multipart/form-data";
+        if (!IsPostBack)
+        {
+            
+            //DatosDireccion();
+            Session["TipoSolicitud"] = null;
+            Session["NombreSolicitud"] = null;
+
+            if (cUsuario.Regimen == "1")
+            {
+                Response.Redirect("try.aspx", true);
+            }
+
+            if (cLogica.ConsultaDepartamentos())
+            {
+                drpDepartamento.DataSource = cLogica.DtDatos;
+                drpDepartamento.DataTextField = "Nombre";
+                drpDepartamento.DataValueField = "DepartamentoId";
+                drpDepartamento.DataBind();
+                drpDepartamento.Items.Add(lst);
+                drpDepartamento.SelectedIndex = drpDepartamento.Items.IndexOf(drpDepartamento.Items.FindByValue("-1"));
+            }
+
+            if (cLogica.ConsultaTiposDocumentos())
+            {
+                drpTipoDocumento.DataSource = cLogica.Ds.Tables[0];
+                drpTipoDocumento.DataTextField = "Descripcion";
+                drpTipoDocumento.DataValueField = "IdTipo";
+                drpTipoDocumento.DataBind();
+                drpTipoDocumento.Items.Add(lst);
+                drpTipoDocumento.SelectedIndex = drpTipoDocumento.Items.IndexOf(drpTipoDocumento.Items.FindByValue("-1"));
+
+                drpTipoDocumentoConf.DataSource = cLogica.Ds.Tables[0];
+                drpTipoDocumentoConf.DataTextField = "Descripcion";
+                drpTipoDocumentoConf.DataValueField = "IdTipo";
+                drpTipoDocumentoConf.DataBind();
+                drpTipoDocumentoConf.Items.Add(lst);
+                drpTipoDocumentoConf.SelectedIndex = drpTipoDocumentoConf.Items.IndexOf(drpTipoDocumentoConf.Items.FindByValue("-1"));
+
+                drpTpoDocEmpleador.DataSource = cLogica.Ds.Tables[1];
+                drpTpoDocEmpleador.DataTextField = "Descripcion";
+                drpTpoDocEmpleador.DataValueField = "IdTipo";
+                drpTpoDocEmpleador.DataBind();
+                drpTpoDocEmpleador.Items.Add(lst);
+                drpTpoDocEmpleador.SelectedIndex = drpTpoDocEmpleador.Items.IndexOf(drpTpoDocEmpleador.Items.FindByValue("-1"));
+
+                drpTipoDocEmpleadorConf.DataSource = cLogica.Ds.Tables[1];
+                drpTipoDocEmpleadorConf.DataTextField = "Descripcion";
+                drpTipoDocEmpleadorConf.DataValueField = "IdTipo";
+                drpTipoDocEmpleadorConf.DataBind();
+                drpTipoDocEmpleadorConf.Items.Add(lst);
+                drpTipoDocEmpleadorConf.SelectedIndex = drpTipoDocEmpleadorConf.Items.IndexOf(drpTipoDocEmpleadorConf.Items.FindByValue("-1"));
+
+            }
+
+            if (Request.QueryString["TipoSolicitud"] != null)
+            {
+                if (Request.QueryString["TipoSolicitud"].ToString() == "5")
+                {
+                    Session["TipoSolicitud"] = "5";// Request.QueryString["TipoSolicitud"].ToString();
+                    Session["NombreSolicitud"] = "Reingreso";
+                }                    
+                else
+                {
+                    Response.Redirect("try.aspx", true);
+                    //MessageAlert1.MensajeAlert("Error al ingresar al modulo, intentelo nuevamente.");
+                    //btnRegistrar.Enabled = false;
+                }
+            }
+            else
+            {
+                Response.Redirect("try.aspx", true);
+                //MessageAlert1.MensajeAlert("Error al ingresar al modulo, intentelo nuevamente.");
+                //btnRegistrar.Enabled = false;
+            }
+        }
+    }
+
+    private void DatosDireccion()
+    {
+        //if (cLogica.ConsultaNomenclaturaDireccion())
+        //{
+        //    ddtUbicaciones.DataSource = cLogica.Ds.Tables[4];
+        //    ddtUbicaciones.DataTextField = "Descripcion";
+        //    ddtUbicaciones.DataValueField = "Nomenclatura";
+        //    ddtUbicaciones.DataBind();
+        //    ddtUbicaciones.Items.Add("");
+        //    ddtUbicaciones.Items.FindByText("").Selected = true;
+
+           
+        //    ddtCardinal2.DataSource = cLogica.Ds.Tables[3];
+        //    ddtCardinal2.DataTextField = "Descripcion";
+        //    ddtCardinal2.DataValueField = "Nomenclatura";
+        //    ddtCardinal2.DataBind();
+        //    ddtCardinal2.Items.Add("");
+        //    ddtCardinal2.Items.FindByText("").Selected = true;
+
+           
+        //    ddtCardinal.DataSource = cLogica.Ds.Tables[2];
+        //    ddtCardinal.DataTextField = "Descripcion";
+        //    ddtCardinal.DataValueField = "Nomenclatura";
+        //    ddtCardinal.DataBind();
+        //    ddtCardinal.Items.Add("");
+        //    ddtCardinal.Items.FindByText("").Selected = true;
+
+        //    ddlUbicaciones1.DataSource = cLogica.Ds.Tables[0];
+        //    ddlUbicaciones1.DataTextField = "Descripcion";
+        //    ddlUbicaciones1.DataValueField = "Nomenclatura";
+        //    ddlUbicaciones1.DataBind();
+        //    ddlUbicaciones1.Items.Add("");
+        //    ddlUbicaciones1.Items.FindByText("").Selected = true;
+           
+        //    ddlUbicaciones2.DataSource = cLogica.Ds.Tables[0];
+        //    ddlUbicaciones2.DataTextField = "Descripcion";
+        //    ddlUbicaciones2.DataValueField = "Nomenclatura";
+        //    ddlUbicaciones2.DataBind();
+        //    ddlUbicaciones2.Items.Add("");
+        //    ddlUbicaciones2.Items.FindByText("").Selected = true;
+            
+        //}
+    }
+
+    protected void drpDepartamento_SelectedIndexChanged(object sender, EventArgs e)
+    {
+        ConsultarCiudad(drpDepartamento.SelectedValue);
+    }
+
+    private void ConsultarCiudad(string depto)
+    {
+        if (cLogica.ConsultaCiudadDepartamentos(depto,Convert.ToInt16(cUsuario.Regimen)))
+        {
+            drpMunicipio.DataSource = cLogica.DtDatos;
+            drpMunicipio.DataTextField = "Nombre";
+            drpMunicipio.DataValueField = "valor";
+            drpMunicipio.DataBind();
+            drpMunicipio.Items.Add(lst);
+            drpMunicipio.SelectedIndex = drpMunicipio.Items.IndexOf(drpMunicipio.Items.FindByValue("-1"));
+        }
+        drpMunicipio.Focus();
+    }
+
+    protected void btnRegistrar_Click(object sender, EventArgs e)
+    {
+        Message1.Ocultar();
+        MessageAlert1.Ocultar();
+        csValidation ValidaCampos = new csValidation();
+
+        if (FileUpload1.HasFile)
+        {
+            string fileExt = System.IO.Path.GetExtension(FileUpload1.FileName);
+
+            if (fileExt.ToLower() == ".pdf")
+            {
+                int _size = Convert.ToInt32(System.Configuration.ConfigurationManager.AppSettings["LenFilePlano"]);
+
+                if ((FileUpload1.PostedFile.ContentLength > _size))
+                {
+                    MessageAlert1.MensajeAlert("El tamaño del archivo supera el tamaño permitido de 2MB, por favor verifique.");
+                    return;
+                }
+
+                if (!ValidaCampos.Telefono(txtTelefono.Text.Trim()))
+                {
+                    MessageAlert1.MensajeAlert(ValidaCampos.Mensaje);
+                    return;
+                }
+
+                if (!ValidaCampos.Celular(txtCelular.Text.Trim()))
+                {
+                    MessageAlert1.MensajeAlert(ValidaCampos.Mensaje);
+                    return;
+                }
+
+                if (!ValidaCampos.DocumentoEmpleador(txtDocEmpleador.Text.Trim()))
+                {
+                    MessageAlert1.MensajeAlert(ValidaCampos.Mensaje);
+                    return;
+                }
+
+                if (!ValidaCampos.DocumentoBeneficiario(Convert.ToInt32(drpTipoDocumento.SelectedValue), txtNoDocumento.Text.Trim()))
+                {
+                    MessageAlert1.MensajeAlert(ValidaCampos.Mensaje);
+                    return;
+                }
+
+                if (!ValidaCampos.FechaIngreso(txtFIngreso.Text.Trim(),2))
+                {
+                    MessageAlert1.MensajeAlert(ValidaCampos.Mensaje);
+                    return;
+                }
+
+                //if (drpTipoDocumento.SelectedValue == "-1")
+                //{
+                //    MessageAlert1.MensajeAlert("Seleccione el tipo de documento.");
+                //    return;
+                //}
+
+                string sDia, sMes, sAno;
+                sDia = DateTime.Now.Day.ToString().Length == 1 ? "0" + DateTime.Now.Day.ToString() : DateTime.Now.Day.ToString();
+                sMes = DateTime.Now.Month.ToString().Length == 1 ? "0" + DateTime.Now.Month.ToString() : DateTime.Now.Month.ToString();
+                sAno = DateTime.Now.Year.ToString();
+                string FechaHoy = sDia + sMes + sAno;
+
+                string RutaFile = ConfigurationManager.AppSettings["RutaFile"].ToString();
+
+                string sNameFile = txtNoDocumento.Text.Trim() + "_" + System.Guid.NewGuid().ToString().Replace("-", "").Substring(1, 4);
+
+                string RutaBD;
+
+
+                //Si no existen las carpetas se crean
+                if (!Directory.Exists(RutaFile + "\\" + FechaHoy + "\\" + Session["NombreSolicitud"].ToString() + "\\"))
+                {
+                    DirectoryInfo d = Directory.CreateDirectory(RutaFile + "\\" + FechaHoy + "\\" + Session["NombreSolicitud"].ToString() + "\\");
+                }
+
+                string pathFile = RutaFile + FechaHoy + "\\" + Session["NombreSolicitud"].ToString() + "\\" + sNameFile + fileExt.ToLower();
+                RutaBD = FechaHoy + "\\" + Session["NombreSolicitud"].ToString() + "\\" + sNameFile + fileExt.ToLower();
+
+                if (cLogica.CrearPreReingreso_new(cUsuario.IdAsesor, cUsuario.Regimen, Session["TipoSolicitud"].ToString(), drpTipoDocumento.SelectedValue,
+                        txtNoDocumento.Text.Trim(), txtIBC.Text.Trim().Replace(".", ""), txtFIngreso.Text.Trim(), drpTipoCotizante.SelectedValue, drpTpoDocEmpleador.SelectedValue,
+                        txtDocEmpleador.Text.Trim(), IdOcupacion.Text, txtLuis.Text.Trim(), txtTelefono.Text.Trim(), txtCelular.Text.Trim(),
+                        drpDepartamento.SelectedValue, drpMunicipio.SelectedValue, 
+                        txtCorreo.Text.Trim(), RutaBD, drpIps.SelectedValue))
+                {
+                    FileUpload1.PostedFile.SaveAs(pathFile);
+                    Message1.MensajeInformativo("Los datos se registraron satisfactoriamente.");
+                    FiltroXTipoSolicitud1.ConsultarAnexos(cUsuario.IdAsesor, Session["TipoSolicitud"].ToString(),string.Empty);
+                }
+                else
+                {
+                    MessageAlert1.MensajeAlert(cLogica.Mensaje);
+                }
+                LimpiarVentana();
+            }
+            else
+            {
+                MessageAlert1.MensajeAlert("La extensión del archivo no es correcto.");
+            }
+        }
+        else
+        {
+            MessageAlert1.MensajeAlert("Seleccione el soporte");
+        }
+    }
+
+    private void LimpiarVentana()
+    {
+        drpTipoDocumento.SelectedIndex = drpTipoDocumento.Items.IndexOf(drpTipoDocumento.Items.FindByValue("-1"));
+        txtNoDocumento.Text = txtCelular.Text = txtDocEmpleador.Text = txtTelefono.Text = txtLuis.Text = txtIBC.Text = txtFIngreso.Text= txtCorreo.Text = string.Empty;
+        drpDepartamento.SelectedIndex = drpDepartamento.Items.IndexOf(drpDepartamento.Items.FindByValue("-1"));
+        drpMunicipio.SelectedIndex = drpMunicipio.Items.IndexOf(drpMunicipio.Items.FindByValue("-1"));
+        drpTipoCotizante.SelectedIndex = drpTipoCotizante.Items.IndexOf(drpTipoCotizante.Items.FindByValue("-1"));
+        drpTpoDocEmpleador.SelectedIndex = drpTpoDocEmpleador.Items.IndexOf(drpTpoDocEmpleador.Items.FindByValue("-1"));
+        drpIps.SelectedIndex = drpIps.Items.IndexOf(drpIps.Items.FindByValue("-1"));
+        IdOcupacion.Text = txtOcupacion.Text = string.Empty;
+    }
+
+    [WebMethod]
+    [ScriptMethod(ResponseFormat = ResponseFormat.Json)]
+    public static String BuscarOcupacion(String textoBuscar)
+    {
+
+        using (SqlConnection cn = new SqlConnection(ConfigurationManager.ConnectionStrings["CnBD"].ConnectionString))
+        {
+            try
+            {
+                cn.Open();
+                SqlCommand cmd = new SqlCommand("Dbo.pajsOcupacion", cn);
+                cmd.Parameters.Add("@txt", SqlDbType.NVarChar).Value = textoBuscar;
+                cmd.CommandType = CommandType.StoredProcedure;
+                SqlDataReader dr = cmd.ExecuteReader();
+
+                List<csStructJS.Result> result = new List<csStructJS.Result>();
+                while (dr.Read())
+                {
+                    result.Add(new csStructJS.Result()
+                    {
+                        id = dr["IdOcupacion"].ToString(),
+                        value = dr["Ocupacion"].ToString(),
+                        //dnombre = dr["D_NOMBRE"].ToString()
+                    });
+                }
+                dr.Close();
+
+                return new JavaScriptSerializer().Serialize(result);
+            }
+            catch (Exception ex)
+            {
+                throw (ex);
+            }
+            finally { cn.Close(); cn.Dispose(); }
+        }
+    }
+
+    //protected void Button1_Click(object sender, EventArgs e)
+    //{
+    //    ScriptManager.RegisterClientScriptBlock(this, GetType(), "MyKey", "myFunction();", true);
+    //    string s = txtLuis.Text.Trim();
+    //}
+
+    protected void drpTipoCotizante_SelectedIndexChanged(object sender, EventArgs e)
+    {
+        MessageAlert1.Ocultar();
+        if (drpTipoCotizante.SelectedValue != "-1")
+        {
+            if (drpTipoCotizante.SelectedValue != "2")
+            {
+                int SMLV = Convert.ToInt32(System.Configuration.ConfigurationManager.AppSettings["SMLV"].ToString());
+                if (Convert.ToInt32(txtIBC.Text.Trim().Replace(".", "")) < SMLV)
+                {
+                    MessageAlert1.MensajeAlert("De acuerdo al tipo de Cotizante seleccionado, el IBC digitado es incorrecto.");
+                    txtIBC.Focus();
+                }
+
+            }
+        }
+           
+    }
+
+    private void ConsultaIPS(Int16 Opc, string CiudadId, Int16 IdRegimen)
+    {
+        if (cLogica.ConsultaIps(Opc, CiudadId, IdRegimen))
+        {
+            drpIps.DataSource = cLogica.DtDatos;
+            drpIps.DataTextField = "Nombre";
+            drpIps.DataValueField = "IdIps";
+            drpIps.DataBind();
+            drpIps.Items.Add(lst);
+            drpIps.SelectedIndex = drpIps.Items.IndexOf(drpIps.Items.FindByValue("-1"));
+
+        }
+    }
+
+
+    protected void drpMunicipio_SelectedIndexChanged(object sender, EventArgs e)
+    {
+        if (drpMunicipio.SelectedValue != "-1")
+        {
+            ConsultaIPS(2, drpMunicipio.SelectedValue, Convert.ToInt16(cUsuario.Regimen));
+        }
+    }
+}

@@ -1,0 +1,131 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+public partial class controls_AFE_ctrDatosComplementarios : System.Web.UI.UserControl
+{
+    csLogic cLogica = new csLogic();
+    protected ListItem lstEncuesta = new ListItem("Seleccionar", "-1");
+    protected ListItem lst1 = new ListItem("Seleccionar", "-1");
+    protected ListItem lstDptoLugar = new ListItem("Seleccionar", "-1");
+    protected ListItem lstMunicipio = new ListItem("Seleccionar", "-1");
+    protected ListItem lstIps = new ListItem("Seleccionar", "-1");
+    protected ListItem lstAfp = new ListItem("Seleccionar", "-1");
+    protected ListItem lstArl = new ListItem("Seleccionar", "-1");
+
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        if (!IsPostBack)
+        {
+            if (cLogica.ConsultaSisbenXTipoAfiliacion("1"))
+            {
+                drpEncuestaSISBEN.DataSource = cLogica.DtDatos;
+                drpEncuestaSISBEN.DataTextField = "Codigo";
+                drpEncuestaSISBEN.DataValueField = "IdSisbenAfil";
+                drpEncuestaSISBEN.DataBind();
+                drpEncuestaSISBEN.Items.Add(lstEncuesta);
+                drpEncuestaSISBEN.SelectedIndex = drpEncuestaSISBEN.Items.IndexOf(drpEncuestaSISBEN.Items.FindByValue("-1"));
+            }
+
+            if (cLogica.ConsultaPoblacionEspecial())
+            {
+                drpPoblacionEsp.DataSource = cLogica.DtDatos;
+                drpPoblacionEsp.DataTextField = "Descripcion";
+                drpPoblacionEsp.DataValueField = "IdPoblacionE";
+                drpPoblacionEsp.DataBind();
+                drpPoblacionEsp.Items.Add(lst1);
+                drpPoblacionEsp.SelectedIndex = drpPoblacionEsp.Items.IndexOf(drpPoblacionEsp.Items.FindByValue("-1"));
+            }
+
+            if (Session["DepartamentosLugar"] != null)
+            {
+                drpDpto.DataSource = (DataTable)Session["DepartamentosLugar"];
+                drpDpto.DataTextField = "Nombre";
+                drpDpto.DataValueField = "DepartamentoId";
+                drpDpto.DataBind();
+                drpDpto.Items.Add(lstDptoLugar);
+                drpDpto.SelectedIndex = drpDpto.Items.IndexOf(drpDpto.Items.FindByValue("-1"));
+            }
+
+            if (cLogica.Administradoras())
+            {
+                drpAfp.DataSource = cLogica.Ds.Tables[0];
+                drpAfp.DataTextField = "Nombre";
+                drpAfp.DataValueField = "IdAfp";
+                drpAfp.DataBind();
+                drpAfp.Items.Add(lstAfp);
+                drpAfp.SelectedIndex = drpAfp.Items.IndexOf(drpAfp.Items.FindByValue("-1"));
+
+                drpArl.DataSource = cLogica.Ds.Tables[1];
+                drpArl.DataTextField = "Nombre";
+                drpArl.DataValueField = "IdArl";
+                drpArl.DataBind();
+                drpArl.Items.Add(lstArl);
+                drpArl.SelectedIndex = drpArl.Items.IndexOf(drpArl.Items.FindByValue("-1"));
+            }
+        }
+    }
+
+    public int CalcularPorcentaje(int paso, int totalCampos)
+    {
+        int llenos = 0;
+
+        if (!(drpEtniaCot.SelectedValue != "-1")) llenos++;
+        if (!(drpDiscapacidad.SelectedValue!="-1")) llenos++;
+        if (!(drpTieneEncuestaSisben.SelectedValue != "-1")) llenos++;
+
+        int porcentaje = (int)(((double)llenos / totalCampos) * 100);
+        Session["PorDatosComplementarios"] = porcentaje;
+        return porcentaje;
+    }
+
+    private void ConsultaIPS(Int16 Opc, string CiudadId, Int16 IdRegimen)
+    {
+        if (cLogica.ConsultaIps(Opc, CiudadId, IdRegimen))
+        {            
+            drpIps.DataSource = cLogica.DtDatos;
+            drpIps.DataTextField = "Nombre";
+            drpIps.DataValueField = "IdIps";
+            drpIps.DataBind();
+            drpIps.Items.Add(lstIps);
+            drpIps.SelectedIndex = drpIps.Items.IndexOf(drpIps.Items.FindByValue("-1"));      
+        }
+    }
+
+    protected void drpCiudad_SelectedIndexChanged(object sender, EventArgs e)
+    {
+        if (drpCiudad.SelectedValue != "-1")
+        {            
+            ConsultaIPS(2, drpCiudad.SelectedValue, Convert.ToInt16(Session["IdRegimen"].ToString()));
+            txtLocalidad.Focus();          
+        }
+    }
+
+    private void ConsultarCiudadXDepartamento(string Depto)
+    {
+        if (cLogica.ConsultaCiudadDepartamentosLugar(Depto))
+        {
+            lstMunicipio = new ListItem("Seleccionar", "-1");
+
+            drpCiudad.DataSource = cLogica.DtDatos;
+            drpCiudad.DataTextField = "Nombre";
+            drpCiudad.DataValueField = "valor";
+            drpCiudad.DataBind();
+            drpCiudad.Items.Add(lstMunicipio);
+            drpCiudad.SelectedIndex = drpCiudad.Items.IndexOf(drpCiudad.Items.FindByValue("-1"));
+        }
+    }
+
+    protected void drpDpto_SelectedIndexChanged(object sender, EventArgs e)
+    {
+        if (drpDpto.SelectedValue != "-1")
+        {
+            ConsultarCiudadXDepartamento(drpDpto.SelectedValue);
+            drpCiudad.Focus();
+        }
+    }
+}

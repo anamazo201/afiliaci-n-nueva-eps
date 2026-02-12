@@ -1,0 +1,266 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterAdmin.master.cs" Inherits="master_MasterCoordinador" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NuevaNet | PYS</title>
+    <link rel="icon" href="../dist/img/favicon.ico" type="image/x-icon" />
+    <!-- Google Font: Source Sans Pro -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="../plugins/fontawesome-free/css/all.min.css" />
+    <!-- Ionicons -->
+    <link rel="stylesheet" href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css" />
+    <!-- Tempusdominus Bootstrap 4 
+    <link rel="stylesheet" href="../plugins/tempusdominus-bootstrap-4/css/tempusdominus-bootstrap-4.min.css" />-->
+    <!-- iCheck 
+    <link rel="stylesheet" href="../plugins/icheck-bootstrap/icheck-bootstrap.min.css" />-->
+    <!-- JQVMap -->
+    <link rel="stylesheet" href="../plugins/jqvmap/jqvmap.min.css" />
+    <!-- Theme style -->
+    <link rel="stylesheet" href="../dist/css/adminlte.min.css" />
+    <!-- overlayScrollbars -->
+    <link rel="stylesheet" href="../plugins/overlayScrollbars/css/OverlayScrollbars.min.css" />
+    <!-- Daterange picker 
+    <link rel="stylesheet" href="../plugins/daterangepicker/daterangepicker.css" />-->
+    <!-- summernote -->
+    <link rel="stylesheet" href="../plugins/summernote/summernote-bs4.min.css" />
+    <link href="../plugins/timepicker/jquery-ui.css" rel="stylesheet" />
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body class="hold-transition sidebar-mini layout-fixed sidebar-collapse">
+    <div class="wrapper">
+        <!-- Preloader -->
+        <%-- <div class="preloader flex-column justify-content-center align-items-center">
+            <img class="animation__shake" src="../dist/img/AdminInventoryLogo.png" alt="AdminLTELogo"
+                height="60" width="60">
+        </div>--%>
+        <!-- Navbar -->
+        <nav class="main-header navbar navbar-expand navbar-white navbar-light">
+            <!-- Left navbar links -->
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" data-widget="pushmenu" href="#" role="button"><i class="fas fa-bars"></i></a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a id="dropdownSubMenu1" href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="nav-link dropdown-toggle">Usuarios</a>
+                    <ul aria-labelledby="dropdownSubMenu1" class="dropdown-menu border-0 shadow">
+                      <li><a href="<%=Page.ResolveUrl("~/pages/Admin/user.aspx")%>" class="dropdown-item">Gestionar</a></li>
+                      <li><a href="<%=Page.ResolveUrl("~/pages/Admin/usermasivo.aspx")%>" class="dropdown-item">Creación Masiva</a></li>
+                    </ul>
+                </li>
+
+                <%--<li class="nav-item d-none d-sm-inline-block">
+                    <a href="<%=Page.ResolveUrl("~/pages/Admin/user.aspx")%>" class="nav-link">Gestión usuarios</a>
+                </li>
+                <li class="nav-item d-none d-sm-inline-block">
+                    <a href="<%=Page.ResolveUrl("~/pages/Admin/usermasivo.aspx")%>" class="nav-link">Creación Masiva</a>
+                </li>--%>
+
+            </ul>
+
+            <!-- Right navbar links -->
+            <ul class="navbar-nav ml-auto">
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link nav-profile" href="#" data-toggle="dropdown">
+                        <%-- <img src="../../dist/img/images2.jpg" alt="Profile" class="img-circle elevation-2">--%>
+
+                        <%-- <div class="image user-panel mt-3 pb-3 mb-3 d-flex">
+                  <img src="<%=Page.ResolveUrl("~/dist/img/images2.jpg")%>" class="img-circle elevation-2" alt="User Image">
+                </div>--%>
+
+                        <span class="d-none d-md-block dropdown-toggle ps-2">
+                            <asp:Label ID="lbluser2" runat="server" Text=""></asp:Label></span>
+                    </a>
+                    <!-- End Profile Iamge Icon -->
+
+                    <ul class="dropdown-menu dropdown-menu-end dropdown-menu-arrow profile">
+                        <li class="dropdown-header">
+                            <img src="<%=Page.ResolveUrl("~/dist/img/images2.jpg")%>" alt="User" class="img-size-50 mr-3 img-circle">
+                            <h6>
+                                <asp:Label ID="lblUser" runat="server" Text="" ForeColor="Black"></asp:Label></h6>
+                            <span>Perfil:
+                                <asp:Label ID="lblRol" runat="server" Text=""></asp:Label></span>
+                        </li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+
+                       <%-- <li>
+                            <a class="dropdown-item d-flex align-items-center" href="#">
+                                <i class="bi bi-person"></i>
+                                <span><a class="dropdown-item" href="<%=Page.ResolveUrl("~/pages/Coordi/profile.aspx")%>">Perfil </a></span>
+                            </a>
+                        </li>--%>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item d-flex align-items-center" href="" data-toggle="modal" data-target="#logoutModal">
+                                <i class="bi bi-box-arrow-right"></i>
+                                <span>Cerrar Sesión</span>
+                            </a>
+                        </li>
+
+                    </ul>
+                    <!-- End Profile Dropdown Items -->
+                </li>
+                <!-- End Profile Nav -->
+            </ul>
+        </nav>
+        <!-- /.navbar -->
+        <!-- Main Sidebar Container -->
+        <aside class="main-sidebar sidebar-dark-primary elevation-4">
+            <!-- Brand Logo -->
+            <a href="#" class="brand-link">
+                <%--<img src="<%=Page.ResolveUrl("~/dist/img/AdminInventoryLogo.png")%>" alt="Inventory Pys" class="brand-image img-circle elevation-3" style="opacity: .8" />--%>
+                <img src="<%=Page.ResolveUrl("~/dist/img/banner.png")%>" alt="NuevaNet" class="brand-image elevation-3" style="opacity: .8">
+                <span class="brand-text font-weight-light">Nueva NET</span>
+            </a>
+
+            <!-- Sidebar -->
+            <div class="sidebar">
+                <!-- Sidebar user panel (optional) -->
+                <div class="user-panel mt-3 pb-3 mb-3 d-flex">
+                    <div class="image">
+                        <img src="<%=Page.ResolveUrl("~/dist/img/images2.jpg")%>" class="img-circle elevation-2" alt="User Image">
+                    </div>
+                    <div class="info">
+                        <a href="Dashboard.aspx" class="d-block">
+                            <asp:Label ID="lblUser1" runat="server" Text="" CssClass="form-text"></asp:Label></a>
+                    </div>
+                </div>
+
+                <!-- Sidebar Menu -->
+                <nav class="mt-2">
+                    <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
+
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">
+                                <i class="nav-icon fas fa-tachometer-alt"></i>
+                                <p>
+                                    Admin Usuarios
+                                     <i class="fas fa-angle-left right"></i>
+                                </p>
+                            </a>
+                            <ul class="nav nav-treeview">                                  
+                                <li class="nav-item">
+                                    <a href="<%=Page.ResolveUrl("~/pages/admin/user.aspx")%>" class="nav-link">
+                                        <i class="far fa-circle nav-icon"></i>
+                                        <p>Gestionar</p>
+                                    </a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a href="<%=Page.ResolveUrl("~/pages/admin/usermasivo.aspx")%>" class="nav-link">
+                                        <i class="far fa-circle nav-icon"></i>
+                                        <p>Creación masiva</p>
+                                    </a>
+                                </li>
+                                <li class="nav-item" runat="server">
+                                    <a href="<%=Page.ResolveUrl("~/pages/admin/viewformafe.aspx")%>" class="nav-link">
+                                      <i class="far fa-circle nav-icon"></i>
+                                      <p>Solicitudes AFD</p>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </nav>
+                <!-- /.sidebar-menu -->
+            </div>
+            <!-- /.sidebar -->
+        </aside>
+        <!-- Content Wrapper. Contains page content -->
+        <div class="content-wrapper">
+            <!-- Main content -->
+            <section class="content">
+                <div class="container-fluid">
+                    <form id="form1" runat="server">
+                        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </form>
+                </div>
+            </section>
+        </div>
+        <footer class="main-footer">
+            <div class="float-right d-none d-sm-block">
+                <b>Versión</b> 3.6.0.0
+            </div>
+            Copyright &copy; <%= DateTime.Now.Year %> <strong>Nueva Net</strong> Todos los derechos reservados - <strong>PROCESOS & SERVICIOS S.A.S</strong>
+        </footer>
+    </div>
+
+
+    <!-- Logout Modal-->
+    <div class="modal fade" id="logoutModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">¿Realmente quiere salir?</h5>
+                    <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+                <div class="modal-body">Seleccione "Salir" si realmente desea terminar la sesión.</div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancelar</button>
+                    <a class="btn btn-primary" href="<%=Page.ResolveUrl("~/pages/WebPuente.aspx")%>">Salir</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ./wrapper -->
+    <!-- jQuery -->
+    <script src="<%=Page.ResolveUrl("~/plugins/jquery/jquery.min.js")%>"></script>
+    <!-- jQuery UI 1.11.4 -->
+    <script src="<%=Page.ResolveUrl("~/plugins/jquery-ui/jquery-ui.min.js")%>"></script>
+    <!-- Resolve conflict in jQuery UI tooltip with Bootstrap tooltip -->
+    <script>
+        $.widget.bridge('uibutton', $.ui.button)
+    </script>
+    <!-- Bootstrap 4 -->
+    <script src="<%=Page.ResolveUrl("~/plugins/bootstrap/js/bootstrap.bundle.min.js")%>"></script>
+    <!-- ChartJS 
+    <script src="<%=Page.ResolveUrl("~/plugins/chart.js/Chart.min.js")%>"></script>-->
+    <!-- Sparkline 
+    <script src="<%=Page.ResolveUrl("~/plugins/sparklines/sparkline.js")%>"></script>-->
+    <!-- JQVMap -->
+    <script src="<%=Page.ResolveUrl("~/plugins/jqvmap/jquery.vmap.min.js")%>"></script>
+    <script src="<%=Page.ResolveUrl("~/plugins/jqvmap/maps/jquery.vmap.usa.js")%>"></script>
+    <!-- jQuery Knob Chart -->
+    <script src="<%=Page.ResolveUrl("~/plugins/jquery-knob/jquery.knob.min.js")%>"></script>
+    <!-- daterangepicker -->
+    <script src="<%=Page.ResolveUrl("~/plugins/moment/moment.min.js")%>"></script>
+    <%--  <script src="<%=Page.ResolveUrl("~/plugins/daterangepicker/daterangepicker.js")%>"></script>--%>
+    <!-- Tempusdominus Bootstrap 4 
+    <script src="<%=Page.ResolveUrl("~/plugins/tempusdominus-bootstrap-4/js/tempusdominus-bootstrap-4.min.js")%>"></script>-->
+
+    <script src="<%=Page.ResolveUrl("~/plugins/timepicker/bootstrap-timepicker.js")%>"></script>
+
+    <!-- Summernote -->
+    <script src="<%=Page.ResolveUrl("~/plugins/summernote/summernote-bs4.min.js")%>"></script>
+    <!-- overlayScrollbars 
+    <script src="<%=Page.ResolveUrl("~/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js")%>"></script>-->
+    <!-- AdminLTE App -->
+    <script src="<%=Page.ResolveUrl("~/dist/js/adminlte.js")%>"></script>
+    <!-- AdminLTE for demo purposes -->
+    <script src="<%=Page.ResolveUrl("~/dist/js/demo.js")%>"></script>
+    <script src="<%=Page.ResolveUrl("~/dist/js/Utilities.js")%>"></script>
+    <script src="<%=Page.ResolveUrl("~/dist/js/JScript.js")%>"></script>
+    <script src="<%=Page.ResolveUrl("~/dist/js/Calendar.js")%>"></script>
+    <script src="<%=Page.ResolveUrl("~/plugins/timepicker/bootstrap-timepicker.js")%>"></script>
+</body>
+</html>

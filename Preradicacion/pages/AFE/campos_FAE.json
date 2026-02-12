@@ -1,0 +1,1503 @@
+{
+  "Cotizante": [
+    {
+      "NombreCampo": "TipoTramite_1",
+      "X": 70,
+      "Y": 108,
+      "Valor": "1"
+    },
+    {
+      "NombreCampo": "TipoTramite_2",
+      "X": 140,
+      "Y": 108,
+      "Valor": "2"
+    },
+    {
+      "NombreCampo": "TipoAfiliacion_1",
+      "X": 256,
+      "Y": 108,
+      "Valor": "1"
+    },
+    {
+      "NombreCampo": "TipoAfiliacion_2",
+      "X": 330,
+      "Y": 108,
+      "Valor": "2"
+    },
+    {
+      "NombreCampo": "TipoAfiliacion_3",
+      "X": 384,
+      "Y": 108,
+      "Valor": "3"
+    },
+    {
+      "NombreCampo": "TipoAfiliacion_4",
+      "X": 447,
+      "Y": 108,
+      "Valor": "4"
+    },
+    {
+      "NombreCampo": "TipoAfiliacion_5",
+      "X": 505,
+      "Y": 108,
+      "Valor": "5"
+    },
+    {
+      "NombreCampo": "TipoRegimen_1",
+      "X": 572,
+      "Y": 104,
+      "Valor": "2"
+    },
+    {
+      "NombreCampo": "TipoRegimen_2",
+      "X": 572,
+      "Y": 112,
+      "Valor": "1"
+    },
+    {
+      "NombreCampo": "ContribucionSoli_1",
+      "X": 80,
+      "Y": 128,
+      "Valor": "1"
+    },
+    {
+      "NombreCampo": "ContribucionSoli_2",
+      "X": 96,
+      "Y": 128,
+      "Valor": "2"
+    },
+    {
+      "NombreCampo": "TipoAfiliado_1",
+      "X": 186,
+      "Y": 122,
+      "Valor": "1"
+    },
+    {
+      "NombreCampo": "TipoAfiliado_2",
+      "X": 214,
+      "Y": 128,
+      "Valor": "2"
+    },
+    {
+      "NombreCampo": "TipoAfiliado_3",
+      "X": 282,
+      "Y": 121,
+      "Valor": "3"
+    },
+    {
+      "NombreCampo": "TipoAfiliado_4",
+      "X": 296,
+      "Y": 129,
+      "Valor": "4"
+    },
+    {
+      "NombreCampo": "TipoCotizante_1",
+      "X": 406,
+      "Y": 121,
+      "Valor": "3"
+    },
+    {
+      "NombreCampo": "TipoCotizante_2",
+      "X": 406,
+      "Y": 129,
+      "Valor": "1"
+    },
+    {
+      "NombreCampo": "TipoCotizante_3",
+      "X": 473,
+      "Y": 121,
+      "Valor": "2"
+    },
+    {
+      "NombreCampo": "Codigo",
+      "X": 502,
+      "Y": 129
+    },
+    {
+      "NombreCampo": "Apellido1",
+      "X": 74,
+      "Y": 159
+    },
+    {
+      "NombreCampo": "Apellido2",
+      "X": 234,
+      "Y": 159
+    },
+    {
+      "NombreCampo": "Nombre1",
+      "X": 380,
+      "Y": 159
+    },
+    {
+      "NombreCampo": "Nombre2",
+      "X": 512,
+      "Y": 159
+    },
+    {
+      "NombreCampo": "BeneficiarioId",
+      "X": 275,
+      "Y": 176
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_CC",
+      "X": 110,
+      "Y": 176,
+      "Valor": "2"
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_TI",
+      "X": 110,
+      "Y": 176,
+      "Valor": "11"
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_CE",
+      "X": 110,
+      "Y": 176,
+      "Valor": "4"
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_RC",
+      "X": 110,
+      "Y": 176,
+      "Valor": "9"
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_AS",
+      "X": 110,
+      "Y": 176,
+      "Valor": "1"
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_CN",
+      "X": 110,
+      "Y": 176,
+      "Valor": "5"
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_CD",
+      "X": 110,
+      "Y": 176,
+      "Valor": "3"
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_PT",
+      "X": 110,
+      "Y": 176,
+      "Valor": "8"
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_PA",
+      "X": 110,
+      "Y": 176,
+      "Valor": "7"
+    },
+	{
+      "NombreCampo": "BeneficiarioTipoId_SC",
+      "X": 110,
+      "Y": 176,
+      "Valor": "10"
+    },
+    {
+      "NombreCampo": "IdGenero_F",
+      "X": 440,
+      "Y": 170,
+      "Valor": "1"
+    },
+    {
+      "NombreCampo": "IdGenero_M",
+      "X": 440,
+      "Y": 178,
+      "Valor": "2"
+    },
+    {
+      "NombreCampo": "IdGeneroIdent_F",
+      "X": 512,
+      "Y": 170,
+      "Valor": "1"
+    },
+    {
+      "NombreCampo": "IdGeneroIdent_M",
+      "X": 526,
+      "Y": 170,
+      "Valor": "2"
+    },
+    {
+      "NombreCampo": "IdGeneroIdent_T",
+      "X": 540,
+      "Y": 170,
+      "Valor": "3"
+    },
+    {
+      "NombreCampo": "IdGeneroIdent_NB",
+      "X": 556,
+      "Y": 170,
+      "Valor": "4"
+    },
+    {
+      "NombreCampo": "IdGeneroIdent_O",
+      "X": 572,
+      "Y": 170,
+      "Valor": "5"
+    },
+    {
+      "NombreCampo": "SexoOtro",
+      "X": 534,
+      "Y": 178
+    },
+    {
+      "NombreCampo": "Nacionalidad",
+      "X": 36,
+      "Y": 193
+    },
+    {
+      "NombreCampo": "Pais",
+      "X": 172,
+      "Y": 193
+    },
+    {
+      "NombreCampo": "DepartamentoLugar",
+      "X": 265,
+      "Y": 193
+    },
+    {
+      "NombreCampo": "MunicipioLugar",
+      "X": 365,
+      "Y": 193
+    },
+    {
+      "NombreCampo": "FechaNacimiento_dia",
+      "X": 512,
+      "Y": 192
+    },
+    {
+      "NombreCampo": "FechaNacimiento_mes",
+      "X": 536,
+      "Y": 192
+    },
+    {
+      "NombreCampo": "FechaNacimiento_ano",
+      "X": 560,
+      "Y": 192
+    },
+    {
+      "NombreCampo": "IdEtnia",
+      "X": 34,
+      "Y": 218
+    },
+    {
+      "NombreCampo": "ComunidadIndigena",
+      "X": 72,
+      "Y": 218
+    },
+    {
+      "NombreCampo": "Discapacidad_Si",
+      "X": 120,
+      "Y": 218,
+      "Valor": "1"
+    },
+    {
+      "NombreCampo": "Discapacidad_No",
+      "X": 147,
+      "Y": 218,
+      "Valor": "2"
+    },
+    {
+      "NombreCampo": "Categoria",
+      "X": 210,
+      "Y": 216
+    },
+    {
+      "NombreCampo": "TieneEncuestaSisben_si",
+      "X": 260,
+      "Y": 218,
+      "Valor": "1"
+    },
+    {
+      "NombreCampo": "TieneEncuestaSisben_no",
+      "X": 284,
+      "Y": 218,
+      "Valor": "2"
+    },
+    {
+      "NombreCampo": "NivelClasificacionSisben",
+      "X": 360,
+      "Y": 218
+    },
+	{
+      "NombreCampo": "GrupoClasificacionSisben",
+      "X": 392,
+      "Y": 218
+    },
+    {
+      "NombreCampo": "CodigoPoblacionE",
+      "X": 488,
+      "Y": 218
+    },
+    {
+      "NombreCampo": "Arl",
+      "X": 508,
+      "Y": 218
+    },
+    {
+      "NombreCampo": "Afp",
+      "X": 30,
+      "Y": 236
+    },
+    {
+      "NombreCampo": "Salario",
+      "X": 140,
+      "Y": 236
+    },
+    {
+      "NombreCampo": "TarifaContrib",
+      "X": 284,
+      "Y": 236
+    },
+    {
+      "NombreCampo": "Direccion",
+      "X": 422,
+      "Y": 236
+    },
+    {
+      "NombreCampo": "Telefono",
+      "X": 50,
+      "Y": 252
+    },
+    {
+      "NombreCampo": "Celular",
+      "X": 180,
+      "Y": 252
+    },
+    {
+      "NombreCampo": "Correo",
+      "X": 264,
+      "Y": 252
+    },
+    {
+      "NombreCampo": "DepartamentoContacto",
+      "X": 454,
+      "Y": 252
+    },
+    {
+      "NombreCampo": "MunicipioContacto",
+      "X": 30,
+      "Y": 268
+    },
+    {
+      "NombreCampo": "LocalidadComuna",
+      "X": 170,
+      "Y": 268
+    },
+    {
+      "NombreCampo": "IdZona_1",
+      "X": 412,
+      "Y": 267,
+      "Valor": "1"
+    },
+    {
+      "NombreCampo": "IdZona_2",
+      "X": 453,
+      "Y": 267,
+      "Valor": "2"
+    },
+    {
+      "NombreCampo": "IdZona_3",
+      "X": 495,
+      "Y": 267,
+      "Valor": "3"
+    },
+    {
+      "NombreCampo": "IdZona_4",
+      "X": 530,
+      "Y": 267,
+      "Valor": "4"
+    },
+    {
+      "NombreCampo": "CodigoIps",
+      "X": 554,
+      "Y": 267
+    },
+	{
+      "NombreCampo": "RazonSocial",
+      "X": 26,
+      "Y": 563
+    },
+	{
+      "NombreCampo": "EmpleadorTipoId_NI",
+      "X": 150,
+      "Y": 563,
+      "Valor": "4"
+    },
+	{
+      "NombreCampo": "EmpleadorTipoId_TI",
+      "X": 164,
+      "Y": 563,
+      "Valor": "3"
+    },
+	{
+      "NombreCampo": "EmpleadorTipoId_CC",
+      "X": 180,
+      "Y": 563,
+      "Valor": "2"
+    },
+	{
+      "NombreCampo": "EmpleadorTipoId_CE",
+      "X": 194,
+      "Y": 563,
+      "Valor": "1"
+    },
+	{
+      "NombreCampo": "EmpleadorTipoId_SC",
+      "X": 210,
+      "Y": 563,
+      "Valor": "7"
+    },
+	{
+      "NombreCampo": "EmpleadorTipoId_PA",
+      "X": 226,
+      "Y": 563,
+      "Valor": "8"
+    },
+	{
+      "NombreCampo": "EmpleadorTipoId_CD",
+      "X": 240,
+      "Y": 563,
+      "Valor": "6"
+    },
+	{
+      "NombreCampo": "EmpleadorTipoId_PT",
+      "X": 256,
+      "Y": 563,
+      "Valor": "9"
+    },
+	{
+      "NombreCampo": "EmpleadorId",
+      "X": 272,
+      "Y": 563
+    },
+	{
+      "NombreCampo": "DireccionEmpresa",
+      "X": 68,
+      "Y": 580
+    },
+	{
+      "NombreCampo": "TelefonoEmpresa",
+      "X": 180,
+      "Y": 580
+    },
+	{
+      "NombreCampo": "CorreoEmpresa",
+      "X": 272,
+      "Y": 580
+    },
+	{
+      "NombreCampo": "NombreDptoEmp",
+      "X": 402,
+      "Y": 580
+    },
+	{
+      "NombreCampo": "NombreCiudadEmp",
+      "X": 506,
+      "Y": 580
+    },
+	{
+      "NombreCampo": "N7",
+      "X": 194,
+      "Y": 642
+    },
+	{
+      "NombreCampo": "N9",
+      "X": 414,
+      "Y": 595
+    },
+	{
+      "NombreCampo": "TrasladoMismoReg",
+      "X": 575,
+      "Y": 600
+    },
+	{
+      "NombreCampo": "TrasladoDifeReg",
+      "X": 575,
+      "Y": 605
+    },
+	{
+      "NombreCampo": "CodigoEpsAnterior",
+      "X": 180,
+      "Y": 705
+    },
+	{
+      "NombreCampo": "Aut69",
+      "X": 574,
+      "Y": 727
+    },
+	{
+      "NombreCampo": "Aut70",
+      "X": 574,
+      "Y": 733
+    },
+	{
+      "NombreCampo": "Aut71",
+      "X": 574,
+      "Y": 747
+    },
+	{
+      "NombreCampo": "Aut72",
+      "X": 574,
+      "Y": 754
+    },
+	{
+      "NombreCampo": "Aut73",
+      "X": 574,
+      "Y": 761
+    },
+	{
+      "NombreCampo": "Aut74",
+      "X": 574,
+      "Y": 768
+    },
+	{
+      "NombreCampo": "Aut75",
+      "X": 574,
+      "Y": 775
+    },
+	{
+      "NombreCampo": "Aut76",
+      "X": 574,
+      "Y": 782
+    },
+	{
+      "NombreCampo": "Aut77",
+      "X": 574,
+      "Y": 789
+    },
+	{
+      "NombreCampo": "Aut78",
+      "X": 574,
+      "Y": 796
+    },
+	{
+      "NombreCampo": "FechaNovedad_dia",
+      "X": 272,
+      "Y": 705
+    },
+    {
+      "NombreCampo": "FechaNovedad_mes",
+      "X": 292,
+      "Y": 705
+    },
+    {
+      "NombreCampo": "FechaNovedad_ano",
+      "X": 310,
+      "Y": 705
+    },
+	{
+      "NombreCampo": "CausaExcepcion",
+      "X": 410,
+      "Y": 705
+    },
+	{
+      "NombreCampo": "ObservacionInternoMed",
+      "X": 80,
+      "Y": 1040
+    }
+  ],
+
+  "Conyuge": [
+    {
+      "NombreCampo": "Apellido1",
+      "X": 74,
+      "Y": 294
+    },
+    {
+      "NombreCampo": "Apellido2",
+      "X": 234,
+      "Y": 294
+    },
+    {
+      "NombreCampo": "Nombre1",
+      "X": 380,
+      "Y": 294
+    },
+    {
+      "NombreCampo": "Nombre2",
+      "X": 512,
+      "Y": 294
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_TI",
+      "X": 96,
+      "Y": 311,
+      "Valor": "11"
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_SC",
+      "X": 96,
+      "Y": 311,
+      "Valor": "10"
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_CC",
+      "X": 96,
+      "Y": 311,
+      "Valor": "2"
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_CD",
+      "X": 96,
+      "Y": 311,
+      "Valor": "3"
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_CE",
+      "X": 96,
+      "Y": 311,
+      "Valor": "4"
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_PT",
+      "X": 96,
+      "Y": 311,
+      "Valor": "8"
+    },
+    {
+      "NombreCampo": "BeneficiarioId",
+      "X": 220,
+      "Y": 310
+    },
+    {
+      "NombreCampo": "IdGenero_F",
+      "X": 440,
+      "Y": 306,
+      "Valor": "1"
+    },
+    {
+      "NombreCampo": "IdGenero_M",
+      "X": 440,
+      "Y": 314,
+      "Valor": "2"
+    },
+    {
+      "NombreCampo": "IdGeneroIdent_F",
+      "X": 512,
+      "Y": 306,
+      "Valor": "1"
+    },
+    {
+      "NombreCampo": "IdGeneroIdent_M",
+      "X": 526,
+      "Y": 306,
+      "Valor": "2"
+    },
+    {
+      "NombreCampo": "IdGeneroIdent_T",
+      "X": 540,
+      "Y": 306,
+      "Valor": "3"
+    },
+    {
+      "NombreCampo": "IdGeneroIdent_NB",
+      "X": 556,
+      "Y": 306,
+      "Valor": "4"
+    },
+    {
+      "NombreCampo": "IdGeneroIdent_O",
+      "X": 572,
+      "Y": 306,
+      "Valor": "5"
+    },
+    {
+      "NombreCampo": "SexoOtro",
+      "X": 534,
+      "Y": 314
+    },
+
+    {
+      "NombreCampo": "Nacionalidad",
+      "X": 36,
+      "Y": 328
+    },
+    {
+      "NombreCampo": "Pais",
+      "X": 172,
+      "Y": 328
+    },
+    {
+      "NombreCampo": "DepartamentoLugar",
+      "X": 265,
+      "Y": 328
+    },
+    {
+      "NombreCampo": "MunicipioLugar",
+      "X": 365,
+      "Y": 328
+    },
+    {
+      "NombreCampo": "FechaNacimiento_dia",
+      "X": 512,
+      "Y": 328
+    },
+    {
+      "NombreCampo": "FechaNacimiento_mes",
+      "X": 536,
+      "Y": 328
+    },
+    {
+      "NombreCampo": "FechaNacimiento_ano",
+      "X": 560,
+      "Y": 328
+    }
+  ],
+
+  "Beneficiario_DatosBasicos": [
+    {
+      "NombreCampo": "NombresApellidos",
+      "X": 32,
+      "Y": 362,
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_CN",
+      "X": 198,
+      "Y": 362,
+      "Valor": "5",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_ME",
+      "X": 198,
+      "Y": 362,
+      "Valor": "6",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_CE",
+      "X": 198,
+      "Y": 160,
+      "Valor": "4",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_RC",
+      "X": 198,
+      "Y": 362,
+      "Valor": "9",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_TI",
+      "X": 198,
+      "Y": 362,
+      "Valor": "11",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_CC",
+      "X": 198,
+      "Y": 362,
+      "Valor": "2",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_CE",
+      "X": 198,
+      "Y": 362,
+      "Valor": "4",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_SC",
+      "X": 198,
+      "Y": 362,
+      "Valor": "10",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_PA",
+      "X": 198,
+      "Y": 362,
+      "Valor": "7",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_CD",
+      "X": 198,
+      "Y": 362,
+      "Valor": "3",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_AS",
+      "X": 198,
+      "Y": 362,
+      "Valor": "1",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_PT",
+      "X": 198,
+      "Y": 362,
+      "Valor": "8",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "BeneficiarioId",
+      "X": 265,
+      "Y": 362,
+      "IncrementoY": 10
+    },
+
+    {
+      "NombreCampo": "IdGenero_M",
+      "X": 400,
+      "Y": 362,
+      "Valor": "2",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "IdGenero_F",
+      "X": 388,
+      "Y": 362,
+      "Valor": "1",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "IdGeneroIdent_F",
+      "X": 410,
+      "Y": 362,
+      "Valor": "1",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "IdGeneroIdent_M",
+      "X": 418,
+      "Y": 362,
+      "Valor": "2",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "IdGeneroIdent_T",
+      "X": 428,
+      "Y": 362,
+      "Valor": "3",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "IdGeneroIdent_NB",
+      "X": 436,
+      "Y": 362,
+      "Valor": "4",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "IdGeneroIdent_O",
+      "X": 444,
+      "Y": 362,
+      "Valor": "5",
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "SexoOtro",
+      "X": 534,
+      "Y": 178,
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "Nacionalidad",
+      "X": 332,
+      "Y": 362,
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "Pais",
+      "X": 468,
+      "Y": 362,
+      "IncrementoY": 10
+    },    
+    {
+      "NombreCampo": "DepartamentoLugar",
+      "X": 492,
+      "Y": 362,
+      "IncrementoY": 10
+    },
+	{
+      "NombreCampo": "MunicipioLugar",
+      "X": 514,
+      "Y": 362,
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "FechaNacimiento_dia",
+      "X": 542,
+      "Y": 362,
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "FechaNacimiento_mes",
+      "X": 558,
+      "Y": 362,
+      "IncrementoY": 10
+    },
+    {
+      "NombreCampo": "FechaNacimiento_ano",
+      "X": 570,
+      "Y": 362,
+      "IncrementoY": 10
+    }
+  ],
+
+  "Beneficiario_DatosComplementarios": [
+    {
+      "NombreCampo": "Parentesco",
+      "X": 32,
+      "Y": 430,
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 0, 2, 4, 4] 
+    },
+    {
+      "NombreCampo": "IdEtnia",
+      "X": 95,
+      "Y": 430,
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 0, 2, 4, 4] 
+    },
+	{
+      "NombreCampo": "ComunidadIndigena",
+      "X": 114,
+      "Y": 430,
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 0, 2, 4, 4] 
+    },
+	{
+      "NombreCampo": "CodigoPoblacionE",
+      "X": 164,
+      "Y": 430,
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 0, 2, 4, 4] 
+    },
+	{
+      "NombreCampo": "TieneEncuestaSisben_si",
+      "X": 210,
+      "Y": 430,
+      "Valor": "1",
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 0, 2, 4, 4] 
+    },
+    {
+      "NombreCampo": "TieneEncuestaSisben_no",
+      "X": 232,
+      "Y": 430,
+      "Valor": "2",
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 0, 2, 4, 4] 
+    },
+    {
+      "NombreCampo": "NivelClasificacionSisben",
+      "X": 255,
+      "Y": 430,
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 0, 2, 4, 4] 
+    },
+	{
+      "NombreCampo": "GrupoClasificacionSisben",
+      "X": 274,
+      "Y": 430,
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 0, 2, 4, 4] 
+    },
+	{
+      "NombreCampo": "Discapacidad_Si",
+      "X": 292,
+      "Y": 430,
+      "Valor": "1",
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 0, 2, 4, 4] 
+    },
+    {
+      "NombreCampo": "Discapacidad_No",
+      "X": 304,
+      "Y": 430,
+      "Valor": "2",
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 0, 2, 4, 4] 
+    },
+	{
+      "NombreCampo": "DepartamentoContacto",
+      "X": 380,
+      "Y": 430,
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 0, 2, 4, 4] 
+    },
+    {
+      "NombreCampo": "MunicipioContacto",
+      "X": 432,
+      "Y": 430,
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 0, 2, 4, 4] 
+    },
+	{
+      "NombreCampo": "IdZona_1",
+      "X": 482,
+      "Y": 430,
+      "Valor": "1",
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 0, 2, 4, 4] 
+    },
+    {
+      "NombreCampo": "IdZona_2",
+      "X": 510,
+      "Y": 430,
+      "Valor": "2",
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 0, 2, 4, 4] 
+    },
+    {
+      "NombreCampo": "IdZona_3",
+      "X": 542,
+      "Y": 430,
+      "Valor": "3",
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 0, 2, 4, 4] 
+    },
+    {
+      "NombreCampo": "IdZona_4",
+      "X": 572,
+      "Y": 430,
+      "Valor": "4",
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 0, 2, 4, 4] 
+    }
+  ],
+
+  "Beneficiario_DatosFinales": [
+    {
+      "NombreCampo": "Celular",
+      "X": 32,
+      "Y": 495,
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 1, 2, 2, 3] 
+    },
+    {
+      "NombreCampo": "Direccion",
+      "X": 171,
+      "Y": 495,
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 1, 2, 2, 3] 
+    },
+	{
+      "NombreCampo": "LocalidadComuna",
+      "X": 274,
+      "Y": 495,
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 1, 2, 2, 3] 
+    },
+	{
+      "NombreCampo": "Correo",
+      "X": 316,
+      "Y": 495,
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 1, 2, 2, 3] 
+    },	
+	{
+      "NombreCampo": "CodigoIps",
+      "X": 566,
+      "Y": 495,
+      "IncrementoY": 10,
+	  "OffsetsY": [0, 1, 2, 2, 3] 
+    }
+  ],
+  
+  "CartaDD": [
+    {
+      "NombreCampo": "NombresApellidos",
+      "X": 52,
+      "Y": 167
+    },
+	{
+      "NombreCampo": "BeneficiarioTipoId_RC",
+      "X": 465,
+      "Y": 166,
+      "Valor": "9"
+    },
+	{
+      "NombreCampo": "BeneficiarioTipoId_TI",
+      "X": 465,
+      "Y": 166,
+      "Valor": "11"
+    },
+	{
+      "NombreCampo": "BeneficiarioTipoId_CC",
+      "X": 465,
+      "Y": 166,
+      "Valor": "2"
+    },
+	{
+      "NombreCampo": "BeneficiarioTipoId_CE",
+      "X": 465,
+      "Y": 166,
+      "Valor": "4"
+    },
+	{
+      "NombreCampo": "BeneficiarioTipoId_SC",
+      "X": 465,
+      "Y": 166,
+      "Valor": "10"
+    },
+	{
+      "NombreCampo": "BeneficiarioTipoId_CD",
+      "X": 465,
+      "Y": 166,
+      "Valor": "3"
+    },
+	{
+      "NombreCampo": "BeneficiarioTipoId_PE",
+      "X": 465,
+      "Y": 166,
+      "Valor": "12"
+    },
+	{
+      "NombreCampo": "BeneficiarioTipoId_PT",
+      "X": 465,
+      "Y": 166,
+      "Valor": "8"
+    },
+    {
+      "NombreCampo": "BeneficiarioTipoId_PA",
+      "X": 465,
+      "Y": 166,
+      "Valor": "7"
+    },	
+	{
+      "NombreCampo": "BeneficiarioId",
+      "X": 70,
+      "Y": 182
+    },
+	{
+      "NombreCampo": "MunicipioLugar",
+      "X": 180,
+      "Y": 182
+    },
+	{
+      "NombreCampo": "P1_Si",
+      "X": 298,
+      "Y": 211,
+      "Valor": "Si"
+    },
+	{
+      "NombreCampo": "P1_No",
+      "X": 320,
+      "Y": 211,
+      "Valor": "No"
+    },	
+	{
+      "NombreCampo": "P2_Si",
+      "X": 298,
+      "Y": 249,
+      "Valor": "Si"
+    },
+	{
+      "NombreCampo": "P2_No",
+      "X": 320,
+      "Y": 249,
+      "Valor": "No"
+    },
+	{
+      "NombreCampo": "P3_Si",
+      "X": 298,
+      "Y": 282,
+      "Valor": "Si"
+    },
+	{
+      "NombreCampo": "P3_No",
+      "X": 320,
+      "Y": 282,
+      "Valor": "No"
+    },
+	{
+      "NombreCampo": "P4_Si",
+      "X": 298,
+      "Y": 311,
+      "Valor": "Si"
+    },
+	{
+      "NombreCampo": "P4_No",
+      "X": 320,
+      "Y": 311,
+      "Valor": "No"
+    },
+	{
+      "NombreCampo": "P5_Si",
+      "X": 298,
+      "Y": 333,
+      "Valor": "Si"
+    },
+	{
+      "NombreCampo": "P5_No",
+      "X": 320,
+      "Y": 333,
+      "Valor": "No"
+    },
+	{
+      "NombreCampo": "Celular",
+      "X": 416,
+      "Y": 249
+    },
+	{
+      "NombreCampo": "Correo",
+      "X": 428,
+      "Y": 262
+    },
+	{
+      "NombreCampo": "P6_Si",
+      "X": 354,
+      "Y": 279,
+      "Valor": "Si"
+    },
+	{
+      "NombreCampo": "P6_No",
+      "X": 375,
+      "Y": 279,
+      "Valor": "No"
+    },
+	{
+      "NombreCampo": "P7_Si",
+      "X": 511,
+      "Y": 303,
+      "Valor": "Si"
+    },
+	{
+      "NombreCampo": "P7_No",
+      "X": 533,
+      "Y": 303,
+      "Valor": "No"
+    },
+	{
+      "NombreCampo": "P8_Si",
+      "X": 541,
+      "Y": 341,
+      "Valor": "Si"
+    },
+	{
+      "NombreCampo": "P8_No",
+      "X": 566,
+      "Y": 341,
+      "Valor": "No"
+    },
+	{
+      "NombreCampo": "BeneficiarioId",
+      "X": 136,
+      "Y": 428
+    },
+	{
+      "NombreCampo": "BeneficiarioTipoIdCodigo",
+      "X": 70,
+      "Y": 428
+    },
+	{
+      "NombreCampo": "FechaSolicitud",
+      "X": 110,
+      "Y": 440
+    },
+	{
+      "NombreCampo": "Direccion",
+      "X": 76,
+      "Y": 454
+    },
+	{
+      "NombreCampo": "Telefono",
+      "X": 56,
+      "Y": 468
+    },
+	{
+      "NombreCampo": "DepartamentoContacto",
+      "X": 94,
+      "Y": 480
+    },
+    {
+      "NombreCampo": "MunicipioContacto",
+      "X": 178,
+      "Y": 468
+    },
+	{
+      "NombreCampo": "Codigo",
+      "X": 182,
+      "Y": 1002
+    },
+	{
+      "NombreCampo": "NombreAsesor",
+      "X": 32,
+      "Y": 1002
+    },
+	{
+      "NombreCampo": "NombreConyuge",
+      "X": 332,
+      "Y": 359
+    },
+	{
+      "NombreCampo": "TipoDocConyuge",
+      "X": 512,
+      "Y": 359
+    },
+	{
+      "NombreCampo": "NoDocumentoConyuge",
+      "X": 40,
+      "Y": 378
+    },
+	{
+      "NombreCampo": "DiaTextoFConvivencia",
+      "X": 190,
+      "Y": 378
+    },
+	{
+      "NombreCampo": "AnoTextoFConvivencia",
+      "X": 320,
+      "Y": 378
+    },
+	{
+      "NombreCampo": "ActividadEcono",
+      "X": 32,
+      "Y": 870
+    },
+    {
+      "NombreCampo": "Arl",
+      "X": 117,
+      "Y": 870
+    },
+    {
+      "NombreCampo": "Afp",
+      "X": 237,
+      "Y": 870
+    },
+    {
+      "NombreCampo": "Salario",
+      "X": 364,
+      "Y": 870
+    },
+	{
+      "NombreCampo": "ViviendaPropia_Si",
+      "X": 513,
+      "Y": 857,
+      "Valor": "Si"
+    },
+	{
+      "NombreCampo": "ViviendaPropia_No",
+      "X": 513,
+      "Y": 870,
+      "Valor": "No"
+    },
+	{
+      "NombreCampo": "PAgropecuario_Si",
+      "X": 580,
+      "Y": 857,
+      "Valor": "Si"
+    },
+	{
+      "NombreCampo": "PAgropecuario_No",
+      "X": 580,
+      "Y": 870,
+      "Valor": "No"
+    },
+	{
+      "NombreCampo": "NEscolaridad_Nin",
+      "X": 96,
+      "Y": 886,
+      "Valor": "13"
+    },
+	{
+      "NombreCampo": "NEscolaridad_Pre",
+      "X": 96,
+      "Y": 902,
+      "Valor": "1"
+    },
+	{
+      "NombreCampo": "NEscolaridad_Bap",
+      "X": 96,
+      "Y": 918,
+      "Valor": "2"
+    },
+	{
+      "NombreCampo": "NEscolaridad_Sec",
+      "X": 169,
+      "Y": 886,
+      "Valor": "3"
+    },
+	{
+      "NombreCampo": "NEscolaridad_Mea",
+      "X": 169,
+      "Y": 902,
+      "Valor": "4"
+    },
+	{
+      "NombreCampo": "NEscolaridad_Met",
+      "X": 169,
+      "Y": 918,
+      "Valor": "5"
+    },
+	{
+      "NombreCampo": "NEscolaridad_Nor",
+      "X": 225,
+      "Y": 886,
+      "Valor": "8"
+    },
+	{
+      "NombreCampo": "NEscolaridad_Tecp",
+      "X": 225,
+      "Y": 902,
+      "Valor": "7"
+    },
+	{
+      "NombreCampo": "NEscolaridad_Tecn",
+      "X": 225,
+      "Y": 918,
+      "Valor": "6"
+    },
+	{
+      "NombreCampo": "NEscolaridad_Prof",
+      "X": 278,
+      "Y": 886,
+      "Valor": "9"
+    },
+	{
+      "NombreCampo": "NEscolaridad_Esp",
+      "X": 278,
+      "Y": 902,
+      "Valor": "10"
+    },
+	{
+      "NombreCampo": "NEscolaridad_Maes",
+      "X": 278,
+      "Y": 918,
+      "Valor": "11"
+    },
+	{
+      "NombreCampo": "NEscolaridad_Doc",
+      "X": 321,
+      "Y": 886,
+      "Valor": "12"
+    },
+	{
+      "NombreCampo": "PosicionOcupacional_Pat",
+      "X": 453,
+      "Y": 886,
+      "Valor": "1"
+    },
+	{
+      "NombreCampo": "PosicionOcupacional_Cont",
+      "X": 501,
+      "Y": 886,
+      "Valor": "2"
+    },
+	{
+      "NombreCampo": "PosicionOcupacional_Trab",
+      "X": 578,
+      "Y": 886,
+      "Valor": "3"
+    },
+	{
+      "NombreCampo": "FInicioContrato",
+      "X": 392,
+      "Y": 914
+    }
+	]
+}

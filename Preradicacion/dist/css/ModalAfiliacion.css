@@ -1,0 +1,74 @@
+﻿.miModal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.miModal-container {
+    background: #fff;
+    border-radius: 4px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    overflow: hidden;
+}
+
+.miModal-header {
+    padding: 15px;
+    background: #3498db;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 1rem;
+    border-bottom: 1px solid #0094ff;
+    border-top-left-radius: calc(.3rem - 1px);
+    border-top-right-radius: calc(.3rem - 1px);
+    color:#fff;
+}
+
+.miModal-footer {
+    padding: 15px;
+}
+    .miModal-header h3 {
+        margin: 0;
+        font-size: 1.2em;
+        display: inline-block;
+       
+    }
+
+.miModal-close {
+    float: right;
+    font-size: 1.4em;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.miModal-body {
+    padding: 15px;
+    font-size: 1em;
+}
+
+.miModal-btn {
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9em;
+    border-radius: 3px;
+}
+
+.miModal-btn-success {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.miModal-btn-secondary {
+    background-color: #6c757d;
+    color: #fff;
+}
